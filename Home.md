@@ -2,7 +2,7 @@
 
 <p align="center">A collection of support articles for SerialDraw.</p>
 
-## tcAron functions
+## SerialDraw methods
 
 * [initialise](../wiki/functions/initialise)
 * [pixel](../wiki/functions/initialise)
