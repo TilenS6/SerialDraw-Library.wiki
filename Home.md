@@ -4,10 +4,10 @@
 
 ## SerialDraw methods
 
-* [initialise](../wiki/functions/initialise)
-* [pixel](../wiki/functions/initialise)
-* [background](../wiki/functions/initialise)
-* [fillArea](../wiki/functions/initialise)
-* [clearPage](../wiki/functions/initialise)
-* [fillPage](../wiki/functions/initialise)
-* [clearPixel](../wiki/functions/initialise)
+* [initialise](../wiki/methods/initialise)
+* [pixel](../wiki/methods/initialise)
+* [background](../wiki/methods/initialise)
+* [fillArea](../wiki/methods/initialise)
+* [clearPage](../wiki/methods/initialise)
+* [fillPage](../wiki/methods/initialise)
+* [clearPixel](../wiki/methods/initialise)
